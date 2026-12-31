@@ -1,0 +1,5 @@
+numpy
+opencv-python
+websockets>=14
+mediapipe>=1.5
+ultralytics>=8.4
